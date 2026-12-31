@@ -1,0 +1,11 @@
+# Core training stack
+numpy
+h5py
+pillow
+pympler
+tensorboard
+
+# Deep learning
+torch
+torchvision
+transformers==4.53.2

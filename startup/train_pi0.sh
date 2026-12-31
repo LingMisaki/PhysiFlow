@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+export CUDA_VISIBLE_DEVICES=1
+python3 /data/FlowBody/train_scripts/train_pi0.py\
+        --zvl-h5 /dataset/leverb_full/z_cond_full.h5\
+        --batch-size 256\
+        --logdir runs/pi0_full
