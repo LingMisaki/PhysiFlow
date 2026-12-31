@@ -1,6 +1,6 @@
 # PhysiFlow: Physics-Aware Humanoid Whole-Body VLA via Multi-Brain Latent Flow Matching and Robust Tracking
 
-Official code repository for **PhysiFlow** (IROS 2026), a bio-inspired multi-brain Vision-Language-Action (VLA) framework for physics-aware humanoid whole-body control on the Unitree G1 robot.
+Official code repository for **PhysiFlow** (RCAR 2026), a bio-inspired multi-brain Vision-Language-Action (VLA) framework for physics-aware humanoid whole-body control on the Unitree G1 robot.
 
 ## Overview
 
